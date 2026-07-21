@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stone, Paper & Scissors Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <p>Stone Paper Scissors</p>
+    </header>
+    <div class="choices">
+      <div class="choice" id="paper">
+        <img src="paper.png" alt="" />
+      </div>
+      <div class="choice" id="rock">
+        <img src="rock.png" alt="" />
+      </div>
+      <div class="choice" id="scissors">
+        <img src="scissors.png" alt="" />
+      </div>
+    </div>
+
+    <div class="score-card">
+      <div class="score">
+        <p id="user-score">0</p>
+        <p>You</p>
+      </div>
+      <div class="score">
+        <p id="com-score">0</p>
+        <p>computer</p>
+      </div>
+    </div>
+    <div class="msg-container">
+      <p id="msg">Play Your Move</p>
+    </div>
+    <script src="App.js"></script>
+    <script src="sounds.js" defer></script>
+  </body>
+</html>
